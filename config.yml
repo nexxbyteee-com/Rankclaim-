@@ -1,0 +1,16 @@
+# Cek rank pemain online tiap sekian detik (min 5)
+check-interval-seconds: 30
+
+# Pesan ke pemain saat claim block berubah. Kosongkan untuk mematikan.
+message: "&aClaim block kamu disesuaikan dengan rank &e%rank% &a(%delta% blok)."
+
+# Bonus blok per rank, urutan dari terendah ke tertinggi.
+# Total = Initial Blocks GriefPrevention (3000) + angka di sini.
+# Nama rank harus sama dengan nama group di LuckPerms.
+ranks:
+  default: 0
+  guardian: 12000   # total 15k
+  champion: 22000   # total 25k
+  warlord: 47000    # total 50k
+  titan: 72000      # total 75k
+  king: 97000       # total 100k

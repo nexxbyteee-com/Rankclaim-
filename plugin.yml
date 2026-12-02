@@ -1,0 +1,12 @@
+name: RankClaim
+version: 1.0
+main: id.alstore.rankclaim.RankClaim
+api-version: '1.13'
+softdepend: [GriefPrevention, LuckPerms]
+commands:
+  rankclaim:
+    description: Reload RankClaim
+    permission: rankclaim.admin
+permissions:
+  rankclaim.admin:
+    default: op
